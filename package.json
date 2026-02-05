@@ -1,0 +1,13 @@
+{
+    "name": "google-ai-recommendations",
+    "version": "1.0.0",
+    "description": "Google Retail API Recommendations for Shopify",
+    "main": "api/recommendations.js",
+    "scripts": {
+        "sync-catalog": "node scripts/sync-retail-catalog.js"
+    },
+    "dependencies": {
+        "@google-cloud/retail": "^4.3.0",
+        "dotenv": "^16.3.1"
+    }
+}
